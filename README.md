@@ -3,10 +3,11 @@
 ### Software Engineer | Backend Developer
 
 
+
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://YOUR-DARK-GIF-URL"
+    srcset="https://github4life.herokuapp.com/JoelAug3.gif?dark=true"
   />
   <source
     media="(prefers-color-scheme: light)"
