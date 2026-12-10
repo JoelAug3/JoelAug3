@@ -2,7 +2,22 @@
 
 ### Software Engineer | Backend Developer
 
-![GitHub Game of Life](https://github4life.herokuapp.com/JoelAug3.gif)
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://YOUR-DARK-GIF-URL"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://github4life.herokuapp.com/JoelAug3.gif"
+  />
+  <img
+    alt="JoelAug3 GitHub Game of Life"
+    src="https://github4life.herokuapp.com/JoelAug3.gif"
+  />
+</picture>
+
 
 ---
 
